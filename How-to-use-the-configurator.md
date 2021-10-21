@@ -1,1 +1,1 @@
-TODO: Write configurator instructions.
+TODO: Write configuration script instructions.
